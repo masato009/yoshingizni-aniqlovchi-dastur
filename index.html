@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tug‘ilgan kunni so‘rash</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <h1>Tug‘ilgan kuningizni kiriting</h1>
+
+  <input type="number" id="year" placeholder="Yil (masalan 2000)" />
+
+  <form>
+    <label>Tug‘ilgan oyingizni tanlang:</label>
+    <select id="month" onchange="updateDays()">
+      <option value="">Oy tanlang</option>
+      <option value="1">Yanvar</option>
+      <option value="2">Fevral</option>
+      <option value="3">Mart</option>
+      <option value="4">Aprel</option>
+      <option value="5">May</option>
+      <option value="6">Iyun</option>
+      <option value="7">Iyul</option>
+      <option value="8">Avgust</option>
+      <option value="9">Sentyabr</option>
+      <option value="10">Oktyabr</option>
+      <option value="11">Noyabr</option>
+      <option value="12">Dekabr</option>
+    </select>
+
+    <label>Tug‘ilgan kuningizni tanlang:</label>
+    <select id="day">
+      <option value="">Kun tanlang</option>
+    </select>
+  </form>
+
+  <button type="button" onclick="showBirthday()">Ko‘rish</button>
+  <p id="result"></p>
+</body>
+</html>
